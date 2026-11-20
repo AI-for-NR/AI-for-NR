@@ -24,6 +24,7 @@ And [join our Slack](https://join.slack.com/t/ai-for-nr/shared_invite/zt-4av8vu3
 
 | Date             | Time (ET) | Speaker           |
 |------------------|-----------|-------------------|
+| Wed, Mar 3, 2027 | 10:00 AM  | Jay Kalinani      |
 | Wed, Feb 3, 2027 | 10:00 AM  | Erik Schnetter    |
 | Wed, Dec 2, 2026 | 10:00 AM  | Hengrui Zhu       |
 | Tue, Nov 3, 2026 | 11:00 AM  | Geoffrey Lovelace |
