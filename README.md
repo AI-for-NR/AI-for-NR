@@ -41,5 +41,6 @@ Talks are informal and short—a tool you use daily, a workflow that saved you a
 
 Slides, notes, and links from past talks will be collected here.
 
+* 2026-12-02, Hengrui Zhu: [Test-Driven Development with LLM for NR](./2026-12-02-Test-Driven-Development-with-LLM-for-NR/)
 * 2026-11-03, Geoffrey Lovelace: [Agentic software engineering for SpECTRE](./2026-11-03-Agentic-Software-Engineering-for-SpECTRE/)
 * 2026-10-07, Zach Etienne: [Effective Practices for Agentic LLM Workflows in Numerical Relativity](./2026-10-07-Effective-Practices-for-Agentic-LLM-Workflows-in-Numerical-Relativity/)
